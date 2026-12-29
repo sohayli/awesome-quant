@@ -1,0 +1,269 @@
+{
+ "slug": "goz-kirpma",
+ "title": "PEKİ YA HER GÖZ KIRPTIĞINDA 100 LİRA KAZANSAYDIN?",
+ "fps": 30,
+ "total": 867,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 52,
+   "t0": 0,
+   "t1": 52,
+   "line": "Gözünü kırpıyorsun."
+  },
+  {
+   "shot": "S2",
+   "a": 52,
+   "b": 101,
+   "t0": 0,
+   "t1": 49,
+   "line": "Cebine yüz lira düşüyor."
+  },
+  {
+   "shot": "S3",
+   "a": 101,
+   "b": 159,
+   "t0": 0,
+   "t1": 58,
+   "line": "Kahve alırken kırpıyorsun."
+  },
+  {
+   "shot": "S4",
+   "a": 159,
+   "b": 212,
+   "t0": 0,
+   "t1": 53,
+   "line": "Kahven bedavaya geliyor."
+  },
+  {
+   "shot": "S5",
+   "a": 212,
+   "b": 261,
+   "t0": 0,
+   "t1": 49,
+   "line": "Okulda kırpıyorsun."
+  },
+  {
+   "shot": "S6",
+   "a": 261,
+   "b": 321,
+   "t0": 0,
+   "t1": 60,
+   "line": "Bütün sınıf sana bakıyor."
+  },
+  {
+   "shot": "S7",
+   "a": 321,
+   "b": 442,
+   "t0": 0,
+   "t1": 121,
+   "line": "Peki ya her göz kırptığında, yüz lira kazansaydın?"
+  },
+  {
+   "shot": "S8",
+   "a": 442,
+   "b": 509,
+   "t0": 0,
+   "t1": 67,
+   "line": "Bir dakikada on beş kez kırparsın."
+  },
+  {
+   "shot": "S9",
+   "a": 509,
+   "b": 593,
+   "t0": 0,
+   "t1": 84,
+   "line": "Bu, saatte doksan bin lira eder."
+  },
+  {
+   "shot": "S10",
+   "a": 593,
+   "b": 632,
+   "t0": 0,
+   "t1": 39,
+   "line": "Ama ekrana bakınca,"
+  },
+  {
+   "shot": "S11",
+   "a": 632,
+   "b": 703,
+   "t0": 0,
+   "t1": 71,
+   "line": "beş kata kadar az kırpıyorsun."
+  },
+  {
+   "shot": "S12",
+   "a": 703,
+   "b": 741,
+   "t0": 0,
+   "t1": 38,
+   "line": "Bu gerçek."
+  },
+  {
+   "shot": "S13",
+   "a": 741,
+   "b": 867,
+   "t0": 0,
+   "t1": 126,
+   "line": "Peki bu videoyu izlerken kaç kez kırptın?"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "extreme close-up",
+   "key": 20,
+   "len": 52,
+   "first": 0,
+   "line": "Gözünü kırpıyorsun.",
+   "note": "göz kırpar"
+  },
+  {
+   "id": "S2",
+   "size": "medium",
+   "key": 26,
+   "len": 49,
+   "first": 52,
+   "line": "Cebine yüz lira düşüyor.",
+   "note": "para avucuna düşer"
+  },
+  {
+   "id": "S3",
+   "size": "medium wide",
+   "key": 24,
+   "len": 58,
+   "first": 101,
+   "line": "Kahve alırken kırpıyorsun.",
+   "note": "kahve alır, kırpar"
+  },
+  {
+   "id": "S4",
+   "size": "macro insert",
+   "key": 34,
+   "len": 53,
+   "first": 159,
+   "line": "Kahven bedavaya geliyor.",
+   "note": "para fincanın yanına iner"
+  },
+  {
+   "id": "S5",
+   "size": "medium",
+   "key": 18,
+   "len": 49,
+   "first": 212,
+   "line": "Okulda kırpıyorsun.",
+   "note": "sırada, gergin, kırpar"
+  },
+  {
+   "id": "S6",
+   "size": "over the shoulder, wide",
+   "key": 34,
+   "len": 60,
+   "first": 261,
+   "line": "Bütün sınıf sana bakıyor.",
+   "note": "sınıf bakar, para yağar"
+  },
+  {
+   "id": "S7",
+   "size": "title, wide",
+   "key": 70,
+   "len": 121,
+   "first": 321,
+   "line": "Peki ya her göz kırptığında, yüz lira kazansaydın?",
+   "note": "başlık"
+  },
+  {
+   "id": "S8",
+   "size": "close-up",
+   "key": 36,
+   "len": 67,
+   "first": 442,
+   "line": "Bir dakikada on beş kez kırparsın.",
+   "note": "dakikada 15"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "key": 58,
+   "len": 84,
+   "first": 509,
+   "line": "Bu, saatte doksan bin lira eder.",
+   "note": "oda para dolu"
+  },
+  {
+   "id": "S10",
+   "size": "close-up",
+   "key": 26,
+   "len": 39,
+   "first": 593,
+   "line": "Ama ekrana bakınca,",
+   "note": "telefon ışığı"
+  },
+  {
+   "id": "S11",
+   "size": "schematic",
+   "key": 46,
+   "len": 71,
+   "first": 632,
+   "line": "beş kata kadar az kırpıyorsun.",
+   "note": "15 ve 3"
+  },
+  {
+   "id": "S12",
+   "size": "extreme close-up",
+   "key": 12,
+   "len": 38,
+   "first": 703,
+   "line": "Bu gerçek.",
+   "note": "kuru gözler"
+  },
+  {
+   "id": "S13",
+   "size": "medium, low angle",
+   "key": 50,
+   "len": 126,
+   "first": 741,
+   "line": "Peki bu videoyu izlerken kaç kez kırptın?",
+   "note": "izleyiciye bakar"
+  }
+ ],
+ "fx": [
+  {
+   "kind": "flash",
+   "color": "#FFF3C4",
+   "o": 0.35,
+   "f": 64
+  },
+  {
+   "kind": "flash",
+   "color": "#FFF3DC",
+   "f": 321
+  },
+  {
+   "kind": "flash",
+   "color": "#9CC4FF",
+   "o": 0.4,
+   "f": 593
+  },
+  {
+   "kind": "flash",
+   "color": "#FF3344",
+   "f": 741
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 10,
+   "f": 741
+  }
+ ],
+ "audio": {
+  "voice": "goz-kirpma/voice.wav",
+  "sfx": "goz-kirpma/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.6809,
+  "music": "goz-kirpma/music.wav",
+  "musicVol": 0.1197
+ }
+}

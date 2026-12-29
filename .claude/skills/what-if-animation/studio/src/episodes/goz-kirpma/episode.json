@@ -1,0 +1,509 @@
+{
+ "id": "GozKirpma",
+ "slug": "goz-kirpma",
+ "topic": "Peki ya her göz kırptığında 100 lira kazansaydın?",
+ "title": [
+  "PEKİ YA HER GÖZ KIRPTIĞINDA",
+  "100 LİRA KAZANSAYDIN?"
+ ],
+ "script": [
+  {
+   "beat": "a",
+   "text": "Gözünü kırpıyorsun.",
+   "pause": 0.42
+  },
+  {
+   "beat": "b",
+   "text": "Cebine yüz lira düşüyor.",
+   "pause": 0.3
+  },
+  {
+   "beat": "c",
+   "text": "Kahve alırken kırpıyorsun.",
+   "pause": 0.42
+  },
+  {
+   "beat": "d",
+   "text": "Kahven bedavaya geliyor.",
+   "pause": 0.3
+  },
+  {
+   "beat": "e",
+   "text": "Okulda kırpıyorsun.",
+   "pause": 0.42
+  },
+  {
+   "beat": "f",
+   "text": "Bütün sınıf sana bakıyor.",
+   "pause": 0.5
+  },
+  {
+   "beat": "g",
+   "text": "Peki ya her göz kırptığında, yüz lira kazansaydın?",
+   "pause": 0.7
+  },
+  {
+   "beat": "h",
+   "text": "Bir dakikada on beş kez kırparsın.",
+   "pause": 0.3
+  },
+  {
+   "beat": "i",
+   "text": "Bu, saatte doksan bin lira eder.",
+   "pause": 0.75
+  },
+  {
+   "beat": "j",
+   "text": "Ama ekrana bakınca, beş kata kadar az kırpıyorsun.",
+   "pause": 0.4
+  },
+  {
+   "beat": "k",
+   "text": "Bu gerçek.",
+   "pause": 0.6
+  },
+  {
+   "beat": "l",
+   "text": "Peki bu videoyu izlerken kaç kez kırptın?",
+   "pause": 1.9
+  }
+ ],
+ "science": [
+  {
+   "iddia": "Ekrana bakarken göz kırpma ortalama 5 kat düşer.",
+   "kaynak": "Patel S, Henderson R, Bradley L, Galloway B, Hunter L. Effect of visual display unit use on blink rate and tear stability. Optom Vis Sci 1991;68(11):888-892. https://pubmed.ncbi.nlm.nih.gov/1766652/",
+   "not": "Tek ve küçük bir çalışma; metinde bu yüzden 'beş kata kadar' deniyor. Özet arama sonucundan okundu, tam metin açılamadı."
+  },
+  {
+   "iddia": "Dakikada 15 kez × 60 × 100 TL = saatte 90.000 TL.",
+   "kaynak": "Dakikada 14-17 kırpma: UNILAD Tech, 2025. Hesap: 15*60*100 = 90000",
+   "not": "Kişiden kişiye değişir."
+  }
+ ],
+ "cast": [
+  "pipHood"
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "extreme close-up",
+   "set": "study",
+   "key": 20,
+   "note": "göz kırpar"
+  },
+  {
+   "id": "S2",
+   "size": "medium",
+   "set": "study",
+   "key": 26,
+   "note": "para avucuna düşer"
+  },
+  {
+   "id": "S3",
+   "size": "medium wide",
+   "set": "kitchen",
+   "key": 24,
+   "note": "kahve alır, kırpar"
+  },
+  {
+   "id": "S4",
+   "size": "macro insert",
+   "set": "kitchen top",
+   "key": 34,
+   "note": "para fincanın yanına iner"
+  },
+  {
+   "id": "S5",
+   "size": "medium",
+   "set": "classroom",
+   "key": 18,
+   "note": "sırada, gergin, kırpar"
+  },
+  {
+   "id": "S6",
+   "size": "over the shoulder, wide",
+   "set": "classroom",
+   "key": 34,
+   "note": "sınıf bakar, para yağar"
+  },
+  {
+   "id": "S7",
+   "size": "title, wide",
+   "set": "rooftop",
+   "key": 70,
+   "note": "başlık"
+  },
+  {
+   "id": "S8",
+   "size": "close-up",
+   "set": "study",
+   "key": 36,
+   "note": "dakikada 15"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "set": "study",
+   "key": 58,
+   "note": "oda para dolu"
+  },
+  {
+   "id": "S10",
+   "size": "close-up",
+   "set": "study night",
+   "key": 26,
+   "note": "telefon ışığı"
+  },
+  {
+   "id": "S11",
+   "size": "schematic",
+   "set": "schematic",
+   "key": 46,
+   "note": "15 ve 3"
+  },
+  {
+   "id": "S12",
+   "size": "extreme close-up",
+   "set": "study night",
+   "key": 12,
+   "note": "kuru gözler"
+  },
+  {
+   "id": "S13",
+   "size": "medium, low angle",
+   "set": "rooftop red",
+   "key": 50,
+   "note": "izleyiciye bakar"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "Gözünü"
+  },
+  {
+   "shot": "S2",
+   "at": "Cebine"
+  },
+  {
+   "shot": "S3",
+   "at": "Kahve"
+  },
+  {
+   "shot": "S4",
+   "at": "Kahven"
+  },
+  {
+   "shot": "S5",
+   "at": "Okulda"
+  },
+  {
+   "shot": "S6",
+   "at": "Bütün"
+  },
+  {
+   "shot": "S7",
+   "at": "Peki"
+  },
+  {
+   "shot": "S8",
+   "at": "Bir"
+  },
+  {
+   "shot": "S9",
+   "at": "Bu"
+  },
+  {
+   "shot": "S10",
+   "at": "Ama"
+  },
+  {
+   "shot": "S11",
+   "at": "beş"
+  },
+  {
+   "shot": "S12",
+   "at": "Bu"
+  },
+  {
+   "shot": "S13",
+   "at": "Peki"
+  }
+ ],
+ "tail": 1.7,
+ "fx": [
+  {
+   "at": "S2+12",
+   "kind": "flash",
+   "color": "#FFF3C4",
+   "o": 0.35
+  },
+  {
+   "at": "S7",
+   "kind": "flash",
+   "color": "#FFF3DC"
+  },
+  {
+   "at": "S10",
+   "kind": "flash",
+   "color": "#9CC4FF",
+   "o": 0.4
+  },
+  {
+   "at": "S13",
+   "kind": "flash",
+   "color": "#FF3344"
+  },
+  {
+   "at": "S13",
+   "kind": "shake",
+   "len": 10,
+   "amp": 10
+  }
+ ],
+ "sound": {
+  "clips": {
+   "room_tone": [
+    "quiet indoor room tone in the evening, faint distant city hum, no voices",
+    12.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ],
+   "paper_land": [
+    "a thick stack of paper sheets dropped flat on a wooden desk, a soft slap and rustle",
+    0.7
+   ],
+   "catch": [
+    "a hand catching a ceramic mug mid-air, soft slap and thud",
+    0.5
+   ],
+   "title_boom": [
+    "a cinematic whoosh rising into a deep boom impact",
+    1.6
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "class_murmur": [
+    "a quiet classroom murmur, kids whispering, chairs shuffling",
+    2.0
+   ],
+   "gasp": [
+    "two young people gasping in surprise at the same moment, cartoon, short",
+    0.8
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "power_hum": [
+    "a deep electrical power grid hum swelling louder, transformers buzzing, rising",
+    3.0
+   ],
+   "switch_off": [
+    "a heavy electrical breaker switching off with a dull clunk",
+    0.5
+   ],
+   "bulb_pop": [
+    "a small light bulb popping out, a tiny glass tink and fizz",
+    0.5
+   ],
+   "shades": [
+    "cool sunglasses sliding on with a swoosh and a bright metallic glint",
+    0.9
+   ],
+   "gulp": [
+    "a nervous cartoon gulp, short",
+    0.5
+   ],
+   "fall_whoosh": [
+    "a small object falling fast through the air, short soft whoosh",
+    0.6
+   ],
+   "power_down": [
+    "a whole city losing power, a deep electrical power-down whine dropping in pitch into silence",
+    2.5
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "room_tone",
+    0.12,
+    "onset",
+    "S7"
+   ],
+   [
+    "S2+12",
+    "ding",
+    0.34
+   ],
+   [
+    "S2+14",
+    "sparkle",
+    0.25
+   ],
+   [
+    "S3+10",
+    "pop",
+    0.2
+   ],
+   [
+    "S4+3",
+    "fall_whoosh",
+    0.2
+   ],
+   [
+    "S4+12",
+    "paper_land",
+    0.5
+   ],
+   [
+    "S4+14",
+    "ding",
+    0.3
+   ],
+   [
+    "S5",
+    "class_murmur",
+    0.2
+   ],
+   [
+    "S6+6",
+    "gasp",
+    0.4
+   ],
+   [
+    "S6+4",
+    "paper_land",
+    0.3
+   ],
+   [
+    "S6+16",
+    "paper_land",
+    0.25
+   ],
+   [
+    "S7",
+    "title_boom",
+    0.2,
+    "peak"
+   ],
+   [
+    "S7",
+    "roof_wind",
+    0.16,
+    "onset"
+   ],
+   [
+    "S9+4",
+    "counter_tick",
+    0.12
+   ],
+   [
+    "S9+46",
+    "ding",
+    0.4
+   ],
+   [
+    "S10",
+    "drone_hit",
+    0.2
+   ],
+   [
+    "S10+4",
+    "power_hum",
+    0.045,
+    "onset",
+    "S12"
+   ],
+   [
+    "S11+2",
+    "pop",
+    0.2
+   ],
+   [
+    "S11+16",
+    "switch_off",
+    0.3
+   ],
+   [
+    "S12+2",
+    "gulp",
+    0.35
+   ],
+   [
+    "S13",
+    "drone_hit",
+    0.1
+   ],
+   [
+    "S13+24",
+    "power_down",
+    0.05
+   ],
+   [
+    "f:845",
+    "ding",
+    0.6
+   ]
+  ],
+  "repeats": [
+   {
+    "at": "S8+4",
+    "clip": "pop",
+    "n": 15,
+    "every": 3.4,
+    "gain": [
+     0.06,
+     0.1
+    ],
+    "pitch": [
+     0.95,
+     1.3
+    ]
+   },
+   {
+    "at": "S6+3",
+    "clip": "ding",
+    "n": 6,
+    "every": 8,
+    "gain": [
+     0.06,
+     0.12
+    ],
+    "pitch": [
+     0.9,
+     1.2
+    ]
+   }
+  ],
+  "music": {
+   "clip": "music",
+   "until": "S10"
+  },
+  "levels": {
+   "sfx_lu": -4,
+   "music_lu": -12.5
+  }
+ }
+}
