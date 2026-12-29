@@ -15,7 +15,7 @@ schematic for the science beat, a cliffhanger blackout). Read the one closest to
 
 - Kullanıcı "yeni bölüm yap: ya … olsaydı" derse bu beceriyi baştan sona uygula; bölüm Türkçe, her cümlenin yüklemi var.
 - **Ses:** `voice.py` (ElevenLabs) yerine `scripts/ses_tr.py`. `script` satırlarında kısa `beat` kimliği (a, b, c…) ve
-  `pause` (sn) olur. Onaylı ses Charon; kayıtları `out/<slug>/satir/` içine konursa `--hazir`.
+  `pause` (sn) olur. **Onaylı ses yalnız Charon:** `scripts/ses_charon.py <slug>`, sonra `ses_tr.py <slug> --hazir`. Piper sesi kullanıcı REDDETTİ, yalnız zamanlama taslağıdır, teslim edilmez.
 - **Efekt:** `studio/library/sfx/` içindeki kayıtlı sesleri aynı ad, metin ve uzunlukla kullan; yenisi API ister.
 - **Son karışım:** `master.py` sonrası `scripts/karistir.py` (söz varken efekti kısar, -14 LUFS).
 - **Tarayıcı:** bulutta `export CHROME=/opt/pw-browsers/chromium_headless_shell`. Yazı tipleri `public/fonts` içinde.
