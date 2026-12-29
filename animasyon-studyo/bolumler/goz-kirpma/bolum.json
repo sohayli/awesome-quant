@@ -1,0 +1,23 @@
+{
+  "ad": "goz-kirpma",
+  "baslik": ["PEKİ YA HER GÖZ KIRPTIĞINDA", "100 LİRA KAZANSAYDIN?"],
+  "ses": { "model": "tr_TR-fettah-medium", "hiz": 1.0 },
+  "satirlar": [
+    { "id": "a", "metin": "Gözünü kırpıyorsun.", "bosluk": 0.42 },
+    { "id": "b", "metin": "Cebine yüz lira düşüyor.", "bosluk": 0.3 },
+    { "id": "c", "metin": "Kahve alırken kırpıyorsun.", "bosluk": 0.42 },
+    { "id": "d", "metin": "Kahven bedavaya geliyor.", "bosluk": 0.3 },
+    { "id": "e", "metin": "Sınav olurken kırpıyorsun.", "bosluk": 0.42 },
+    { "id": "f", "metin": "Bütün sınıf sana bakıyor.", "bosluk": 0.5 },
+    { "id": "g", "metin": "Peki ya her göz kırptığında, yüz lira kazansaydın?", "bosluk": 0.7 },
+    { "id": "h", "metin": "Bir dakikada on beş kez kırparsın.", "bosluk": 0.3 },
+    { "id": "i", "metin": "Bu, saatte doksan bin lira eder.", "bosluk": 0.75 },
+    { "id": "j", "metin": "Ama ekrana bakınca, beş kata kadar az kırpıyorsun.", "bosluk": 0.4 },
+    { "id": "k", "metin": "Bu gerçek.", "bosluk": 0.6 },
+    { "id": "l", "metin": "Peki bu videoyu izlerken kaç kez kırptın?", "bosluk": 1.9 }
+  ],
+  "bilim": [
+    { "iddia": "Ekrana bakarken göz kırpma ortalama 5 kat düşer.", "kaynak": "Patel S, Henderson R, Bradley L, Galloway B, Hunter L. Effect of visual display unit use on blink rate and tear stability. Optom Vis Sci 1991;68(11):888-892. https://pubmed.ncbi.nlm.nih.gov/1766652/", "not": "Tek ve küçük bir çalışma; metinde bu yüzden 'beş kata kadar' deniyor. Özet arama sonucundan okundu, tam metin açılamadı." },
+    { "iddia": "Dakikada 15 kez × 60 × 100 TL = saatte 90.000 TL.", "kaynak": "Dakikada 14-17 kırpma: UNILAD Tech, 2025. Hesap: 15*60*100 = 90000", "not": "Kişiden kişiye değişir." }
+  ]
+}
