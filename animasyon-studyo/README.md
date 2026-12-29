@@ -2,7 +2,7 @@
 
 Tek bir "Peki ya … olsaydı?" fikrinden 20–30 saniyelik, seslendirilmiş çizgi film üretir. Her kare kodla çizilir;
 görsel ya da video modeli kullanılmaz, karakter bu yüzden hiç değişmez. Tarz, YouTube'daki TOI/Miko türü "What if"
-kanallarının ortak dilidir (gün batımı ışığı, kalın çizgi, hızlı kesme). Karakterler ve hikâyeler özgündür.
+kanallarının ortak dilidir (ince lacivert kontur, parlak gündüz mekânları, hızlı kesme). Karakterler ve hikâyeler özgündür.
 
 ## Kurulum
 Node + Playwright (Chromium), ffmpeg, Python 3 + numpy. Ücretsiz Türkçe ses için: `pip install piper-tts sherpa-onnx`

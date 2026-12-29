@@ -27,6 +27,14 @@ onu üret. Hazır kayıt varsa `--hazir`.
 - Gücün kendi geçişi ve sesi olur (örnekte göz kapağı + para sesi). Bedel anında müzik susar, renk soğur.
 - Gerçek kişi, marka, gerçek banknot, başka kanalın karakteri çizilmez.
 
+## Çizim dili (TOI karelerine bakılarak çıkarıldı)
+- İnce lacivert-mor kontur; arka plan çizgisi karakterden daha ince ve soluk.
+- Baş küre gibi yumuşak gölgelenir. Göz, beyazı olmayan koyu oval + düz kirpik kanadı + iki parlama; şaşkın ya da kuru
+  gözde beyaz görünür (`gozBuyuk > 1.05` ya da `kan > 0`).
+- Mekân gündüz ve parlak: krem duvar, turkuaz lambri, doygun kumaş renkleri, kumaşta beyaz parlama.
+- Gece ve kızıl ışık yalnız bedel ve son sahnelerinde: `ORTAM = { sahne: [gölge, vinyet] }`.
+- TOI'nin mavi kapüşonlu kel karakteri çizilmez; bizim karakter Fındık (fındık kabuğu başlık, turuncu atkı).
+
 ## 4. Denetim sırası
 1. `node betik/render.js <ad> pano` → `pano.jpg`'ye bak. Pano geçmeden film render edilmez.
 2. `node betik/render.js <ad> kare 41 66 …` → kırpma, çarpma, geçiş kareleri.
