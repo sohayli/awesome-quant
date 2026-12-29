@@ -1,7 +1,0 @@
-cikti/*
-!cikti/*/
-cikti/*/*
-!cikti/*/satir/
-!cikti/*/zaman.json
-modeller/
-__pycache__/
